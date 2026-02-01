@@ -55,6 +55,7 @@ const TitleStyle = styled.h2`
   --font-family: "Inter", sans-serif;
   color: #000000;
   padding: 10px;
+  margin: 0px;
 `;
 
 const TitleDiscrip = styled.p`
